@@ -1,5 +1,5 @@
 # PasswordGenerator
-## PaswwordGenerator is a program coded with python using customtkinter for ui.
+## PasswordGenerator is a program coded with python using customtkinter for ui
 
 ### It can generate Passwords and also Encrypt them
 
